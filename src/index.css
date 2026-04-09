@@ -1,0 +1,236 @@
+/* navbar */
+.page {
+  background-color: #ececec;
+}
+
+.tag {
+  text-decoration: none;
+}
+
+/* searchbar */
+.searchbtn{
+  border-radius:5px;
+  border:none;
+}
+
+
+.hero-section {
+  border-radius: 5px;
+  height: 600px;
+  width: 1200px;
+}
+
+.footer {
+  background-color: #25343f;
+}
+.btn-subscribe {
+  background-color: #f63049;
+  color: white;
+}
+
+.horizontal {
+  border: 1px solid #bfc9d1;
+  height: 40px;
+}
+
+/* first photo */
+.first-look {
+  font-family: "Moon Dance", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  height: 700px;
+  font-size: 100px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://img.freepik.com/free-photo/black-friday-sales-sign-neon-light_23-2151833073.jpg?semt=ais_hybrid&w=740&q=80");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: relative;
+}
+
+.first-lookup1 {
+  font-family: "Moon Dance", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  padding-left: 100px;
+}
+
+.first-lookup {
+  font-family: "Moon Dance", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  padding-left: 100px;
+}
+
+/* hover effect */
+.container1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* height: 500px; */
+  padding: 50px 0;
+  gap: 20px;
+  background-image: linear-gradient(rgba(13, 14, 13, 0.39), rgb(239, 233, 233));
+}
+.container1 img {
+  width: 300px;
+  aspect-ratio: 9/16;
+  transition: 0.9s;
+  object-fit: cover;
+}
+
+.container1 img:hover {
+  scale: 1.1;
+}
+
+.blackshade {
+  background-color: linear-gradient(rgb(13, 14, 13), rgb(239, 233, 233));
+  width:1000px;
+  height:600px;
+  margin:0 0 0 350px;
+}
+
+.img-car{
+  border-radius:5px;
+  width:400px;
+  height:600px;
+}
+
+/* products */
+.product-container {
+  background-color: #b7d2ee4e;
+  padding:50px 100px;
+}
+
+.container-product {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 30px;
+  justify-content: center;
+}
+
+.buy-btn {
+  border: none;
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  width: 350px;
+  height: 40px;
+}
+
+.product-card {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.product-content {
+  display: grid;
+  align-items: center;
+  justify-content:center;
+  background-color:white;
+  padding:5px 0 0 5px;
+  border-radius:10px;
+}
+
+.product-category{
+  text-transform: uppercase;
+}
+
+.product-card:hover{
+  scale: 1.05;
+  transition: 0.5s;
+}
+
+.btn-page{
+  border:none;
+  border-radius:5px;
+}
+.btn-page:hover{
+  border:none;
+  background-color:green;
+  scale:1.05;
+}
+
+.pages{
+  border-radius:5px;
+}
+
+/* details */
+.details{
+    width:250px;
+}
+
+.details-container{
+    width:1000px;
+    height:600px;
+}
+
+/* profile */
+.login{
+    display: flex;
+    background-color: #b7d2ee4e;
+    justify-content: center;
+    align-items: center;
+    padding: 85px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.form {
+    background-color: white;
+    color: black;
+    font-weight: 600;
+    border: 2px solid white;
+    border-radius: 10px;
+    height: auto;
+    padding: 40px;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+} 
+
+.mail {
+    background: #F5F5F5; 
+    /* border: ; */
+    width: 100%;
+    height:50px;
+    border-radius:5px;
+    border:2px solid grey;
+    color: black;
+}
+ 
+.forgot {
+    display: flex;
+    gap: 20px;
+}
+.form p {
+    padding: 0 20px;
+    margin-left: 40px;
+}
+.form ::placeholder {
+    color: black;
+    font-size: 20px;
+    color:grey;
+    padding-left:10px;
+}
+
+/* admin */
+.admin-page{
+  height:600px;
+}
+
+.address-account{
+  font-size:18px;
+}
+
+.moredown{
+  height:599px;
+}
+
+
+/* cart  */
